@@ -394,7 +394,7 @@
     var p = projets.find(function (x) { return x.id === id; }); if (!p) return;
     listeModale = projets.filter(function (x) { return x.categorie === p.categorie; });
     var idx = listeModale.indexOf(p);
-    var lignes = [["Client", p.client], ["Univers", cat[p.categorie] && cat[p.categorie].nom], ["Année", p.annee], p.video ? ["Format", "Vidéo verticale · 9:16"] : ["Visuels", String(visuels(p).length)]].filter(function (l) { return l[1]; });
+    var lignes = [["Client", p.client], ["Univers", cat[p.categorie] && cat[p.categorie].nom], ["Année", p.annee], p.video ? ["Format", ({ "1:1": "Vidéo carrée · 1:1", "4:5": "Vidéo portrait · 4:5", "16:9": "Vidéo horizontale · 16:9" })[p.format] || "Vidéo verticale · 9:16"] : ["Visuels", String(visuels(p).length)]].filter(function (l) { return l[1]; });
     var blocs = [["Objectifs", p.objectifs], ["Solution créative", p.solution], ["Résultats", p.resultats]].filter(function (b) { return b[1]; });
     var prec = listeModale[(idx - 1 + listeModale.length) % listeModale.length], suiv = listeModale[(idx + 1) % listeModale.length];
     fiche.innerHTML = '<article class="fiche">' +
@@ -402,7 +402,7 @@
       '<h2 id="fiche-titre">' + echap(p.titre) + '</h2><p class="desc">' + echap(p.description) + "</p></div>" +
       "<dl>" + lignes.map(function (l) { return "<dt>" + l[0] + "</dt><dd>" + echap(l[1]) + "</dd>"; }).join("") + "</dl></div>" +
       (blocs.length ? '<div class="blocs">' + blocs.map(function (b) { return '<div class="bloc"><h3>' + b[0] + "</h3><p>" + echap(b[1]) + "</p></div>"; }).join("") + "</div>" : "") +
-      (p.video ? '<figure class="fiche-video"><video controls playsinline preload="metadata" poster="' + echap(p.couverture) + '" src="' + echap(p.video) + '"></video></figure>' : "") +
+      (p.video ? '<figure class="fiche-video" style="--ar-video:' + echap((p.format || "9:16").replace(":", " / ")) + (p.format === "1:1" || p.format === "16:9" ? ';max-width:560px' : "") + '"><video controls playsinline preload="metadata" poster="' + echap(p.couverture) + '" src="' + echap(p.video) + '"></video></figure>' : "") +
       '<div class="galerie">' + (p.video ? (p.images || []) : visuels(p)).map(function (src, i) {
         return "<figure>" + imgHTML(src, p.titre + " · visuel " + (i + 1), "", i < 4 ? "" : ' loading="lazy"') + "</figure>";
       }).join("") + "</div>" +

@@ -493,7 +493,7 @@ p { margin: 0; }
 
 /* Vidéos (univers Motion design) */
 .fiche-video { margin: 40px auto 0; max-width: 420px; border-radius: 16px; overflow: hidden; background: var(--noir-3); box-shadow: 0 30px 80px rgba(0, 0, 0, .45); }
-.fiche-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; }
+.fiche-video video { display: block; width: 100%; height: auto; aspect-ratio: var(--ar-video, 9 / 16); background: #000; }
 .nb-video { background: var(--orange) !important; color: #fff !important; }
 @media (max-width: 640px) { .fiche-video { max-width: 100%; margin-top: 28px; } }
 

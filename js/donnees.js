@@ -96,6 +96,7 @@ const CATEGORIES = [
      miniature: M + "mon-image.jpg",
      images: [P + "mon-image-2.jpg"], // galerie, facultatif
      video: "videos/ma-video.mp4",     // facultatif : vidéo MP4 (720 x 1280), affichée en premier
+     format: "9:16",                  // facultatif, format de la vidéo : "9:16" (défaut), "4:5", "1:1" ou "16:9"
      publie: true,                    // false = projet masqué
      vedette: false                   // true = mis en avant dans le grand défilé
    },
@@ -218,7 +219,7 @@ const PROJETS = [
     solution: "Une base fixe (logo, adresse, réseaux) et une composition renouvelée à chaque édition : typographies, couleurs et mises en scène de l'orateur.",
     couverture: P + "perez-cdc-grace-joel-ciel.jpg",
     miniature: M + "perez-cdc-grace-joel-ciel.jpg",
-    images: [P + "perez-cdc-kiki-15-juin-2025.jpg", P + "perez-cdc-kiki-22-juin-2025.jpg", P + "perez-cdc-kiki-27-juil-2025.jpg", P + "perez-cdc-23-mars-2025.jpg", P + "perez-cdc-kiki-16-mars-noir.jpg", P + "perez-cdc-bright-11-oct-2026.jpg", P + "perez-cdc-kiki-01-juin.jpg", P + "perez-cdc-09-mars-2025.jpg", P + "perez-cdc-kiki-13-juil-2025-rouge.jpg", P + "perez-cdc-kiki-13-juil-2025-costume.jpg", P + "perez-cdc-ngoua-amour-du-senegal.jpg", P + "perez-culte-relax-11-mai-2025.jpg", P + "perez-cdc-grace-joel-21-juin-2026-bis.jpg", P + "perez-cdc-16-juin-2024.jpg", P + "perez-cdc-grace-joel-20-sept-2026.jpg", P + "perez-cdc-ngoua-31-dec-2023.jpg", P + "perez-cdc-ngoma-16-fev-2025.jpg", P + "perez-cdc-grace-joel-10-mai-2026.jpg", P + "perez-cdc-grace-joel-03-mai-2026.jpg", P + "perez-cdc-kiki-13-juil-2025.jpg", P + "perez-cdc-muamba-05-oct-2025.jpg", P + "perez-cdc-grace-joel-12-juil-2026.jpg", P + "perez-cdc-grace-joel-19-juil-2026.jpg", P + "perez-cdc-grace-joel-26-avril-2026.jpg", P + "perez-cdc-muamba-22-mars-2026.jpg", P + "perez-cdc-grace-joel-25-janvier-2026.jpg", P + "perez-cdc-18-janvier-2026.jpg", P + "perez-cdc-joel-kiki-17-aout-rouge.jpg", P + "perez-cdc-joel-kiki-17-aout-bleu.jpg", P + "perez-cdc-27-avril-2025.jpg", P + "perez-cdc-bright.jpg", P + "perez-cdc-bright-2.jpg", P + "perez-cdc-grace-joel-cercle.jpg", P + "perez-cdc-grace-joel-avril.jpg", P + "perez-cdc-grace-joel-ruban.jpg", P + "perez-cdc-grace-joel-sept.jpg", P + "perez-cdc-grace-joel-06-sept.jpg", P + "perez-cdc-grace-joel-juillet.jpg", P + "perez-cdc-grace-joel-mai.jpg", P + "perez-cdc-octobre.jpg", P + "perez-cdc-muamba.jpg", P + "perez-cdc-muamba-fevrier.jpg", P + "perez-cdc-ngoua-janvier.jpg", P + "perez-cdc-ngoua-decembre.jpg", P + "perez-cdc-kiki.jpg", P + "perez-cdc-zagnidjys.jpg", P + "perez-cdc-ngoua-aout-rouge.jpg", P + "perez-cdc-ngoua-aout-blanc.jpg", P + "perez-cdc-grace-joel-aout.jpg", P + "perez-cdc-grace-joel-jan.jpg", P + "perez-cdc-muamba-aout.jpg", P + "perez-cdc-kiki-vert.jpg", P + "perez-cdc-kiki-avril.jpg", P + "perez-cdc-kiki-sept.jpg", P + "perez-cdc-kiki-dec.jpg", P + "perez-cdc-ngoua-jan-2025.jpg", P + "perez-action-de-grace-2026.jpg", P + "perez-cdc-chaque-dimanche.jpg", P + "perez-cdc-grace-joel-16-aout.jpg", P + "perez-cdc-grace-joel-juin-2026.jpg", P + "perez-cdc-grace-joel-fev-2026.jpg", P + "perez-cdc-grace-joel-21-sept.jpg", P + "perez-cdc-kiki-jan-2026.jpg", P + "perez-cdc-kiki-31-aout.jpg", P + "perez-cdc-kiki-24-aout.jpg", P + "perez-cdc-muamba-mars.jpg", P + "perez-cdc-ngoma-16-fev.jpg", P + "perez-cdc-ngoma-23-fev.jpg", P + "perez-cdc-impacter-2023.jpg", P + "perez-action-de-grace-2023.jpg", P + "perez-cdc-kiki-16-mars-violet.jpg", P + "perez-cdc-kiki-16-mars-bleu.jpg", P + "perez-cdc-grace-joel-05-juil.jpg", P + "perez-cdc-grace-joel-21-juin.jpg", P + "perez-cdc-kiki-18-mai.jpg", P + "perez-cdc-12-oct-2025.jpg", P + "perez-cdc-kiki-12-oct.jpg"],
+    images: [P + "perez-cdc-06-dec-2026.jpg", P + "perez-cdc-kiki-15-juin-2025.jpg", P + "perez-cdc-kiki-22-juin-2025.jpg", P + "perez-cdc-kiki-27-juil-2025.jpg", P + "perez-cdc-23-mars-2025.jpg", P + "perez-cdc-kiki-16-mars-noir.jpg", P + "perez-cdc-bright-11-oct-2026.jpg", P + "perez-cdc-kiki-01-juin.jpg", P + "perez-cdc-09-mars-2025.jpg", P + "perez-cdc-kiki-13-juil-2025-rouge.jpg", P + "perez-cdc-kiki-13-juil-2025-costume.jpg", P + "perez-cdc-ngoua-amour-du-senegal.jpg", P + "perez-culte-relax-11-mai-2025.jpg", P + "perez-cdc-grace-joel-21-juin-2026-bis.jpg", P + "perez-cdc-16-juin-2024.jpg", P + "perez-cdc-grace-joel-20-sept-2026.jpg", P + "perez-cdc-ngoua-31-dec-2023.jpg", P + "perez-cdc-ngoma-16-fev-2025.jpg", P + "perez-cdc-grace-joel-10-mai-2026.jpg", P + "perez-cdc-grace-joel-03-mai-2026.jpg", P + "perez-cdc-kiki-13-juil-2025.jpg", P + "perez-cdc-muamba-05-oct-2025.jpg", P + "perez-cdc-grace-joel-12-juil-2026.jpg", P + "perez-cdc-grace-joel-19-juil-2026.jpg", P + "perez-cdc-grace-joel-26-avril-2026.jpg", P + "perez-cdc-muamba-22-mars-2026.jpg", P + "perez-cdc-grace-joel-25-janvier-2026.jpg", P + "perez-cdc-18-janvier-2026.jpg", P + "perez-cdc-joel-kiki-17-aout-rouge.jpg", P + "perez-cdc-joel-kiki-17-aout-bleu.jpg", P + "perez-cdc-27-avril-2025.jpg", P + "perez-cdc-bright.jpg", P + "perez-cdc-bright-2.jpg", P + "perez-cdc-grace-joel-cercle.jpg", P + "perez-cdc-grace-joel-avril.jpg", P + "perez-cdc-grace-joel-ruban.jpg", P + "perez-cdc-grace-joel-sept.jpg", P + "perez-cdc-grace-joel-06-sept.jpg", P + "perez-cdc-grace-joel-juillet.jpg", P + "perez-cdc-grace-joel-mai.jpg", P + "perez-cdc-octobre.jpg", P + "perez-cdc-muamba.jpg", P + "perez-cdc-muamba-fevrier.jpg", P + "perez-cdc-ngoua-janvier.jpg", P + "perez-cdc-ngoua-decembre.jpg", P + "perez-cdc-kiki.jpg", P + "perez-cdc-zagnidjys.jpg", P + "perez-cdc-ngoua-aout-rouge.jpg", P + "perez-cdc-ngoua-aout-blanc.jpg", P + "perez-cdc-grace-joel-aout.jpg", P + "perez-cdc-grace-joel-jan.jpg", P + "perez-cdc-muamba-aout.jpg", P + "perez-cdc-kiki-vert.jpg", P + "perez-cdc-kiki-avril.jpg", P + "perez-cdc-kiki-sept.jpg", P + "perez-cdc-kiki-dec.jpg", P + "perez-cdc-ngoua-jan-2025.jpg", P + "perez-action-de-grace-2026.jpg", P + "perez-cdc-chaque-dimanche.jpg", P + "perez-cdc-grace-joel-16-aout.jpg", P + "perez-cdc-grace-joel-juin-2026.jpg", P + "perez-cdc-grace-joel-fev-2026.jpg", P + "perez-cdc-grace-joel-21-sept.jpg", P + "perez-cdc-kiki-jan-2026.jpg", P + "perez-cdc-kiki-31-aout.jpg", P + "perez-cdc-kiki-24-aout.jpg", P + "perez-cdc-muamba-mars.jpg", P + "perez-cdc-ngoma-16-fev.jpg", P + "perez-cdc-ngoma-23-fev.jpg", P + "perez-cdc-impacter-2023.jpg", P + "perez-action-de-grace-2023.jpg", P + "perez-cdc-kiki-16-mars-violet.jpg", P + "perez-cdc-kiki-16-mars-bleu.jpg", P + "perez-cdc-grace-joel-05-juil.jpg", P + "perez-cdc-grace-joel-21-juin.jpg", P + "perez-cdc-kiki-18-mai.jpg", P + "perez-cdc-12-oct-2025.jpg", P + "perez-cdc-kiki-12-oct.jpg"],
     publie: true,
     vedette: true
   },
@@ -391,6 +392,34 @@ const PROJETS = [
     vedette: false
   },
   {
+    id: "motion-fae-esmba",
+    titre: "L'Essentiel d'un MBA (EsMBA) · Spot",
+    categorie: "motion",
+    client: "Fondation Africaine pour l'Éducation",
+    annee: "2026",
+    description: "Spot animé de la 5e édition de l'EsMBA, programme de la Fondation Africaine pour l'Éducation avec l'École des dirigeants HEC Montréal : public visé (cadres et dirigeants), formats en ligne et en présentiel, points forts du programme et contacts.",
+    couverture: P + "motion-fae-esmba.jpg",
+    miniature: M + "motion-fae-esmba.jpg",
+    video: V + "motion-fae-esmba.mp4",
+    format: "1:1",
+    publie: true,
+    vedette: false
+  },
+  {
+    id: "motion-synagogue-onction-royale",
+    titre: "Accédez à l'onction royale · Motion",
+    categorie: "motion",
+    client: "Église Synagogue du Sénégal",
+    annee: "2026",
+    description: "Annonce animée de la rencontre « Accédez à l'onction royale » : présentation des orateurs un à un, dates, heure et lieu (Nord Foire Yengoulène), signée LS DESIGN.",
+    couverture: P + "motion-synagogue-onction-royale.jpg",
+    miniature: M + "motion-synagogue-onction-royale.jpg",
+    video: V + "motion-synagogue-onction-royale.mp4",
+    format: "4:5",
+    publie: true,
+    vedette: false
+  },
+  {
     id: "mayakids",
     titre: "Identité visuelle Maï'Ya Kids",
     categorie: "identite",
@@ -406,15 +435,41 @@ const PROJETS = [
     vedette: true
   },
   {
+    id: "mister-congo-2026",
+    titre: "Mister Congo International 2026",
+    categorie: "pub",
+    client: "Nasy Legacy",
+    annee: "2026",
+    description: "Affiche officielle de l'élection Mister Congo International 2026 au Pefaco Hôtel : titrage doré, mise en scène des candidats en tenues traditionnelles au coucher du soleil et bandeau des partenaires.",
+    couverture: P + "mister-congo-2026-affiche.jpg",
+    miniature: M + "mister-congo-2026-affiche.jpg",
+    images: [],
+    publie: true,
+    vedette: false
+  },
+  {
+    id: "elmoutaw-tout-ekomi-vrai",
+    titre: "Elmoutaw Darua · Tout Ekomi Vrai",
+    categorie: "pub",
+    client: "Elmoutaw Darua",
+    annee: "2026",
+    description: "Visuel de promotion du titre « Tout Ekomi Vrai » : portrait en clair-obscur, rose rouge et signature manuscrite de l'artiste.",
+    couverture: P + "elmoutaw-darua-tout-ekomi-vrai.jpg",
+    miniature: M + "elmoutaw-darua-tout-ekomi-vrai.jpg",
+    images: [],
+    publie: true,
+    vedette: false
+  },
+  {
     id: "synagogue-delivrance",
     titre: "Rencontres prophétiques",
     categorie: "pub",
     client: "Église Synagogue du Sénégal",
     annee: "2026",
-    description: "Affiches de rencontres et croisades prophétiques à Dakar (« La délivrance des familles », « Renverser celui qui se cache derrière ma souffrance », « Opération retour à l'envoyeur ») la grande croisade de miracle et guérison à Ziguinchor « Prophète, mon cas est urgent », « Jésus guérit encore », « Détruire le règne de la sorcellerie familiale », « Allons-y chez le voyant » et la « Nuit du jugement », avec les orateurs mis en avant. Également « Énergie 2026 » et « Accédez à l'onction royale ».",
+    description: "Affiches de rencontres et croisades prophétiques à Dakar (« La délivrance des familles », « Renverser celui qui se cache derrière ma souffrance », « Opération retour à l'envoyeur ») la grande croisade de miracle et guérison à Ziguinchor « Prophète, mon cas est urgent », « Jésus guérit encore », « Détruire le règne de la sorcellerie familiale », « Allons-y chez le voyant » et la « Nuit du jugement », avec les orateurs mis en avant. Également « Énergie 2026 », « Accédez à l'onction royale », « Sorcier ! Libère mon étoile », « La louange de ma bouche », « Dominer par la puissance », « De la boue à la gloire » et une affiche d'anniversaire pour un prophète de l'église.",
     couverture: P + "synagogue-onction-royale.jpg",
     miniature: M + "synagogue-onction-royale.jpg",
-    images: [P + "synagogue.jpg", P + "perez-energie-2026-merci.jpg", P + "synagogue-delivrance-familles.jpg", P + "synagogue-renverser.jpg", P + "synagogue-retour-envoyeur.jpg", P + "synagogue-croisade-ziguinchor.jpg", P + "synagogue-delivrance-prophetique-duo.jpg", P + "synagogue-delivrance-prophetique-kairos.jpg", P + "synagogue-souffrance-duo.jpg", P + "synagogue-souffrance-kairos.jpg", P + "synagogue-cas-urgent-duo.jpg", P + "synagogue-cas-urgent-kairos.jpg", P + "synagogue-jesus-guerit-duo.jpg", P + "synagogue-jesus-guerit-kairos.jpg", P + "synagogue-sorcellerie-familiale.jpg", P + "synagogue-delivrance-actes-3.jpg", P + "synagogue-voyant.jpg", P + "synagogue-nuit-jugement.jpg", P + "perez-energie-2026.jpg"],
+    images: [P + "synagogue-sorcier-libere-mon-etoile.jpg", P + "synagogue-louange-de-ma-bouche.jpg", P + "synagogue-dominer-par-la-puissance.jpg", P + "synagogue-boue-a-la-gloire.jpg", P + "synagogue-anniversaire-prophete.jpg", P + "synagogue.jpg", P + "perez-energie-2026-merci.jpg", P + "synagogue-delivrance-familles.jpg", P + "synagogue-renverser.jpg", P + "synagogue-retour-envoyeur.jpg", P + "synagogue-croisade-ziguinchor.jpg", P + "synagogue-delivrance-prophetique-duo.jpg", P + "synagogue-delivrance-prophetique-kairos.jpg", P + "synagogue-souffrance-duo.jpg", P + "synagogue-souffrance-kairos.jpg", P + "synagogue-cas-urgent-duo.jpg", P + "synagogue-cas-urgent-kairos.jpg", P + "synagogue-jesus-guerit-duo.jpg", P + "synagogue-jesus-guerit-kairos.jpg", P + "synagogue-sorcellerie-familiale.jpg", P + "synagogue-delivrance-actes-3.jpg", P + "synagogue-voyant.jpg", P + "synagogue-nuit-jugement.jpg", P + "perez-energie-2026.jpg"],
     publie: true,
     vedette: false
   },
@@ -504,6 +559,19 @@ const PROJETS = [
     vedette: false
   },
   {
+    id: "perez-france-porteur-de-gloire",
+    titre: "T-shirts « Porteur de gloire »",
+    categorie: "perez-france",
+    client: "Perez Chapel France",
+    annee: "2026",
+    description: "Collection de t-shirts oversize pour Perez Chapel France : logo de l'église sur le cœur, flamme et silhouette en bas de face, et au dos deux typographies du message « Porteur de gloire » avec référence biblique, en coloris crème et bordeaux.",
+    couverture: P + "perez-france-porteur-de-gloire-beige.jpg",
+    miniature: M + "perez-france-porteur-de-gloire-beige.jpg",
+    images: [P + "perez-france-porteur-de-gloire-bordeaux.jpg", P + "perez-france-porteur-de-gloire-micro-bordeaux.jpg", P + "perez-france-porteur-de-gloire-micro-creme.jpg"],
+    publie: true,
+    vedette: false
+  },
+  {
     id: "salon-adoration",
     titre: "Salon d'adoration · Je te donne mon cœur",
     categorie: "identite",
@@ -541,7 +609,7 @@ const PROJETS = [
     description: "Affiches hebdomadaires du culte d'enseignement et de prière du jeudi, avec un gabarit typographique fort décliné en plusieurs couleurs.",
     couverture: P + "perez-enseignement-juillet.jpg",
     miniature: M + "perez-enseignement-juillet.jpg",
-    images: [P + "perez-culte-jeudi-05-nov-2026.jpg", P + "perez-enseignement-12-juin-2025.jpg", P + "perez-enseignement-11-juin-2026.jpg", P + "perez-enseignement-10-sept-2026.jpg", P + "perez-enseignement-14-aout-2025.jpg", P + "perez-enseignement-15-oct-2026.jpg", P + "perez-enseignement-16-juil-2026.jpg", P + "perez-enseignement-22-janv-2026.jpg", P + "perez-enseignement-20-nov-2025.jpg", P + "perez-enseignement-21-aout-2025.jpg", P + "perez-enseignement-25-mars-2026.jpg", P + "perez-enseignement-27-juin-2024.jpg", P + "perez-priere-25-juin-2026.jpg", P + "perez-enseignement-08-oct-2026.jpg", P + "perez-enseignement-01-oct-2026-zoom.jpg", P + "perez-enseignement-13-aout-2026.jpg", P + "perez-enseignement-06-aout-2026.jpg", P + "perez-enseignement-18-juin-2026.jpg", P + "perez-enseignement-02-avril-2026-stylo.jpg", P + "perez-enseignement-02-avril-2026-table.jpg", P + "perez-enseignement-10-avril-2025.jpg", P + "perez-enseignement-fev.jpg", P + "perez-enseignement-11-sept.jpg", P + "perez-enseignement-sept-2025.jpg", P + "perez-jeudi-enseignement-2023.jpg", P + "perez-enseignement-20-aout.jpg", P + "perez-enseignement-27-nov.jpg", P + "perez-enseignement-18-sept.jpg", P + "perez-enseignement-05-fev.jpg"],
+    images: [P + "perez-priere-10-dec-2026.jpg", P + "perez-enseignement-03-dec-2026.jpg", P + "perez-culte-jeudi-05-nov-2026.jpg", P + "perez-enseignement-12-juin-2025.jpg", P + "perez-enseignement-11-juin-2026.jpg", P + "perez-enseignement-10-sept-2026.jpg", P + "perez-enseignement-14-aout-2025.jpg", P + "perez-enseignement-15-oct-2026.jpg", P + "perez-enseignement-16-juil-2026.jpg", P + "perez-enseignement-22-janv-2026.jpg", P + "perez-enseignement-20-nov-2025.jpg", P + "perez-enseignement-21-aout-2025.jpg", P + "perez-enseignement-25-mars-2026.jpg", P + "perez-enseignement-27-juin-2024.jpg", P + "perez-priere-25-juin-2026.jpg", P + "perez-enseignement-08-oct-2026.jpg", P + "perez-enseignement-01-oct-2026-zoom.jpg", P + "perez-enseignement-13-aout-2026.jpg", P + "perez-enseignement-06-aout-2026.jpg", P + "perez-enseignement-18-juin-2026.jpg", P + "perez-enseignement-02-avril-2026-stylo.jpg", P + "perez-enseignement-02-avril-2026-table.jpg", P + "perez-enseignement-10-avril-2025.jpg", P + "perez-enseignement-fev.jpg", P + "perez-enseignement-11-sept.jpg", P + "perez-enseignement-sept-2025.jpg", P + "perez-jeudi-enseignement-2023.jpg", P + "perez-enseignement-20-aout.jpg", P + "perez-enseignement-27-nov.jpg", P + "perez-enseignement-18-sept.jpg", P + "perez-enseignement-05-fev.jpg"],
     publie: true,
     vedette: false
   },
@@ -568,7 +636,7 @@ const PROJETS = [
     objectifs: "Annoncer chaque événement avec un visuel fort, tout en gardant les informations pratiques lisibles.",
     couverture: P + "perez-talk-show.jpg",
     miniature: M + "perez-talk-show.jpg",
-    images: [P + "perez-veillee-30-mai-2025.jpg", P + "perez-veillee-27-juin-2025.jpg", P + "perez-03-jours-jeune-juin-2025.jpg", P + "perez-03-jours-jeune-juil-2025.jpg", P + "perez-jeudi-priere-08-jan-2026.jpg", P + "perez-vendredi-priere-25-juil-2024.jpg", P + "perez-coming-soon-soiree-culturelle.jpg", P + "perez-picnic-church-ticket.jpg", P + "perez-veillee-28-avril-2023.jpg", P + "perez-veillee-21-jours-juil-2026.jpg", P + "perez-veillee-24-nov-2023.jpg", P + "perez-veillee-01-aout-2025.jpg", P + "perez-06-heures-priere-jan-2026.jpg", P + "perez-soiree-guerison-19-juil-2024.jpg", P + "perez-soiree-guerison-14-juil-2024.jpg", P + "perez-02-soirees-edification-dec-2025.jpg", P + "perez-soiree-edification-3e-edition.jpg", P + "perez-talk-show-30-juil-2026.jpg", P + "perez-rencontres-de-puissance-2026.jpg", P + "perez-retraite-spirituelle-aout-2025.jpg", P + "perez-retraite-ouvriers-aout-2025.jpg", P + "perez-programme-femmes-mars-2024.jpg", P + "perez-bienvenue-mai-saintete.jpg", P + "perez-merci-participation-bleu.jpg", P + "perez-programme-femmes-orange.jpg", P + "perez-programme-femmes-rose.jpg", P + "perez-picnic-church-acte-2.jpg", P + "perez-programme-jeune-janv-2025.jpg", P + "perez-ma-semaine-janv-2024.jpg", P + "perez-programmes-semaine-vert.jpg", P + "perez-programmes-semaine-bleu.jpg", P + "perez-programmes-semaine-vert-mardi.jpg", P + "perez-offrandes-dons-bleu.jpg", P + "perez-offrandes-dons-vert.jpg", P + "perez-ma-semaine-cloture-jeune.jpg", P + "perez-soiree-cinema.jpg", P + "perez-talk-show-cheminement.jpg", P + "perez-talk-show-texte.jpg", P + "perez-projection-ldc.jpg", P + "perez-soiree-cinema-2.jpg", P + "perez-nuit-prophetie.jpg", P + "perez-bien-finir-2025.jpg", P + "perez-06-heures-priere.jpg", P + "perez-06-heures-priere-2025.jpg", P + "perez-amour-attirance.jpg", P + "perez-amour-attirance-carre.jpg", P + "perez-31-prophetie-blanc.jpg", P + "perez-31-prophetie-violet.jpg", P + "perez-31-bus-gratuit.jpg", P + "perez-31-bus-disponibles.jpg", P + "perez-31-coming-soon.jpg", P + "perez-picnic-coming-soon.jpg", P + "perez-bien-finir-lombo.jpg", P + "perez-bien-finir-muamba.jpg", P + "perez-bien-finir-kiki.jpg", P + "perez-concert-chorale.jpg", P + "perez-culte-celebration-2023.jpg"],
+    images: [P + "perez-6h-priere-non-stop-11-dec-2026.jpg", P + "perez-veillee-30-mai-2025.jpg", P + "perez-veillee-27-juin-2025.jpg", P + "perez-03-jours-jeune-juin-2025.jpg", P + "perez-03-jours-jeune-juil-2025.jpg", P + "perez-jeudi-priere-08-jan-2026.jpg", P + "perez-vendredi-priere-25-juil-2024.jpg", P + "perez-coming-soon-soiree-culturelle.jpg", P + "perez-picnic-church-ticket.jpg", P + "perez-veillee-28-avril-2023.jpg", P + "perez-veillee-21-jours-juil-2026.jpg", P + "perez-veillee-24-nov-2023.jpg", P + "perez-veillee-01-aout-2025.jpg", P + "perez-06-heures-priere-jan-2026.jpg", P + "perez-soiree-guerison-19-juil-2024.jpg", P + "perez-soiree-guerison-14-juil-2024.jpg", P + "perez-02-soirees-edification-dec-2025.jpg", P + "perez-soiree-edification-3e-edition.jpg", P + "perez-talk-show-30-juil-2026.jpg", P + "perez-rencontres-de-puissance-2026.jpg", P + "perez-retraite-spirituelle-aout-2025.jpg", P + "perez-retraite-ouvriers-aout-2025.jpg", P + "perez-programme-femmes-mars-2024.jpg", P + "perez-bienvenue-mai-saintete.jpg", P + "perez-merci-participation-bleu.jpg", P + "perez-programme-femmes-orange.jpg", P + "perez-programme-femmes-rose.jpg", P + "perez-picnic-church-acte-2.jpg", P + "perez-programme-jeune-janv-2025.jpg", P + "perez-ma-semaine-janv-2024.jpg", P + "perez-programmes-semaine-vert.jpg", P + "perez-programmes-semaine-bleu.jpg", P + "perez-programmes-semaine-vert-mardi.jpg", P + "perez-offrandes-dons-bleu.jpg", P + "perez-offrandes-dons-vert.jpg", P + "perez-ma-semaine-cloture-jeune.jpg", P + "perez-soiree-cinema.jpg", P + "perez-talk-show-cheminement.jpg", P + "perez-talk-show-texte.jpg", P + "perez-projection-ldc.jpg", P + "perez-soiree-cinema-2.jpg", P + "perez-nuit-prophetie.jpg", P + "perez-bien-finir-2025.jpg", P + "perez-06-heures-priere.jpg", P + "perez-06-heures-priere-2025.jpg", P + "perez-amour-attirance.jpg", P + "perez-amour-attirance-carre.jpg", P + "perez-31-prophetie-blanc.jpg", P + "perez-31-prophetie-violet.jpg", P + "perez-31-bus-gratuit.jpg", P + "perez-31-bus-disponibles.jpg", P + "perez-31-coming-soon.jpg", P + "perez-picnic-coming-soon.jpg", P + "perez-bien-finir-lombo.jpg", P + "perez-bien-finir-muamba.jpg", P + "perez-bien-finir-kiki.jpg", P + "perez-concert-chorale.jpg", P + "perez-culte-celebration-2023.jpg"],
     publie: true,
     vedette: false
   },
