@@ -27,7 +27,7 @@ const SITE = {
   whatsapp: "221709144136",
   messageWhatsapp: "Bonjour LS DESIGN, j'aimerais parler d'un projet.",
 
-  siteWeb: "",   // À REMPLACER : adresse du site une fois en ligne
+  siteWeb: "https://lsdesign242.netlify.app/",
   email: "",     // optionnel : ton adresse e-mail pro
 
   // PAGES LS DESIGN SUR LES RÉSEAUX
@@ -392,9 +392,9 @@ const PROJETS = [
   },
   {
     id: "mayakids",
-    titre: "Identité visuelle Ma'Ya Kids",
+    titre: "Identité visuelle Maï'Ya Kids",
     categorie: "identite",
-    client: "Ma'Ya Kids",
+    client: "Maï'Ya Kids",
     annee: "2026",
     description: "Création du logo et de l'univers d'une marque pour enfants, présentés sur façade, abribus, affichage et décor intérieur.",
     objectifs: "Créer un signe simple, coloré et mémorable, qui fonctionne en grand format comme en petit.",
@@ -692,9 +692,9 @@ const PROJETS = [
   },
   {
     id: "impact-digicom",
-    titre: "Logo Impact Digicom",
+    titre: "Logo IMPACT DIGICOM",
     categorie: "identite",
-    client: "Impact Digicom",
+    client: "IMPACT DIGICOM",
     annee: "",
     description: "Logotype en relief, bleu et blanc, pour une agence de communication digitale.",
     couverture: P + "impact-digicom-logo.jpg",

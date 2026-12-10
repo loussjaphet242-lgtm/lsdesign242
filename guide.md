@@ -14,7 +14,7 @@ Le brief proposait React/Next.js. Pour un portfolio, j'ai choisi du HTML, CSS et
 ## Contenu du dossier
 
 ```
-ls-design-site/
+lsdesign242/
 ├── index.html            → la page (structure et textes fixes)
 ├── css/style.css         → le design (couleurs, polices, animations)
 ├── js/donnees.js         → ⭐ TES DONNÉES : projets, contacts, réseaux
@@ -26,7 +26,7 @@ ls-design-site/
 │   ├── favicon.png, apple-touch-icon.png
 │   └── apercu-partage.jpg → image affichée quand on partage le lien
 ├── robots.txt, sitemap.xml
-└── GUIDE.md              → ce guide
+└── guide.md              → ce guide
 ```
 
 ## 1. Voir le site sur ton ordinateur
@@ -108,31 +108,25 @@ Tout est en haut de `js/donnees.js`, dans `SITE` : téléphone, numéro WhatsApp
   3. colle-la dans `formspree: ""` dans `js/donnees.js`.
   Le message « Votre demande a bien été envoyée » ne s'affiche que si l'envoi a réellement réussi.
 
-## 5. Mettre le site en ligne (gratuit)
+## 5. Mettre le site à jour en ligne
 
-**Option la plus simple : Netlify Drop**
-1. Va sur [app.netlify.com/drop](https://app.netlify.com/drop) et crée un compte.
-2. Glisse le dossier `ls-design-site` entier sur la page.
-3. Ton site est en ligne en quelques secondes, avec une adresse du type `ls-design.netlify.app` (modifiable dans *Site configuration › Change site name*).
-4. Pour mettre à jour : *Deploys* › glisse à nouveau le dossier.
+Le site est en ligne sur **https://lsdesign242.netlify.app/**. Netlify est relié au dépôt GitHub `loussjaphet242-lgtm/lsdesign242` : chaque modification enregistrée (*commit*) sur la branche `main` met le site à jour automatiquement en une à deux minutes, sans changer le lien.
 
-**Autres options** : GitHub Pages, Vercel ou Cloudflare Pages fonctionnent aussi.
+- **Ajouter des visuels** : dépose-les dans le dossier `ajouter/<id-du-projet>/` sur GitHub (*Add file › Upload files*). Le robot GitHub les redimensionne et les ajoute au projet.
+- **Ajouter une charte** : dépose le PDF dans `ajouter/chartes/` (voir 2 ter).
+- **Modifier un texte** : ouvre `js/donnees.js` sur GitHub, clique sur le crayon, modifie, puis *Commit changes*.
 
-**Nom de domaine** (ex. `lsdesign.sn` ou `lsdesign.com`) : achète-le chez un registraire, puis dans Netlify, *Domain management › Add a domain* et suis les instructions.
+**Nom de domaine** (ex. `lsdesign.sn` ou `lsdesign.com`) : achète-le chez un registraire, puis dans Netlify, *Domain management › Add a domain*. Pense ensuite à remplacer `lsdesign242.netlify.app` dans `index.html` (balises `canonical`, `og:url`, `og:image`), `robots.txt`, `sitemap.xml` et `siteWeb` dans `js/donnees.js`.
 
-## 6. À remplacer avant la publication
+## 6. Encore à compléter
 
 | Où | Quoi |
 |---|---|
 | `js/donnees.js` → `reseaux` | Adresses exactes des pages Facebook et Instagram LS DESIGN (TikTok est rempli) |
-| `js/donnees.js` → `email`, `siteWeb` | Ton e-mail pro et l'adresse finale du site |
+| `js/donnees.js` → `email` | Ton e-mail pro (facultatif) |
 | `js/donnees.js` → `formspree` | Facultatif, pour recevoir les demandes par e-mail |
-| `js/donnees.js` → projet `exemple-video` | Remplace l'exemple par une vraie vidéo (image de couverture + lien TikTok/YouTube) et supprime `exemple: true` |
-| `js/donnees.js` → textes des projets | Relis les descriptions, objectifs et solutions : je les ai rédigés d'après les visuels, ajuste-les à la réalité de chaque mission |
+| `js/donnees.js` → `annee` | Certains projets n'ont pas d'année : complète-la si tu la connais |
 | `js/donnees.js` → `client` | Vérifie que chaque client accepte d'être cité ; sinon mets `client: ""` |
-| `index.html` → balises `og:url` et `og:image` | Mets l'adresse complète du site, ex. `https://lsdesign.sn/images/apercu-partage.jpg` |
-| `robots.txt`, `sitemap.xml` | Remplace `VOTRE-DOMAINE` par ton domaine |
-| `index.html` → `<title>` et `description` | Ajuste si tu veux d'autres mots-clés pour Google |
 
 ## 7. Bon à savoir
 
